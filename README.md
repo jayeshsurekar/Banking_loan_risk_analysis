@@ -31,8 +31,6 @@ Analyze a bank's loan portfolio to understand lending volume, customer risk, def
 1. Executive Overview
 2. Credit Risk Analysis
 3. Loan Portfolio Analysis
-4. Repayment & Collections
-5. Branch & Customer Risk
 
 ## Core KPIs
 Total Loan Value, Approved Loans, Average Loan Amount, Default Rate, High-Risk Loans, Average Credit Score, Average DTI, Late Payment Rate.
